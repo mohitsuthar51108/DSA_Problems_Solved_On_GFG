@@ -33,9 +33,32 @@ arr[] = [-2, -4]
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (2)
+### Accepted Solutions (3)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2026-12-27 09:18:49
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+    int maxSubarraySum(int[] arr) {
+        // Code here
+         int ans = Integer.MIN_VALUE , prefix = 0;
+         for(int i = 0 ; i<arr.length ; i++){
+             prefix+=arr[i];
+             ans = Math.max(ans , prefix);
+             if(prefix<0){
+                 prefix = 0;
+             }
+         }
+         return ans;
+    }
+}
+```
+
+#### Solution 2 (Java)
 
 - **Submitted:** 2026-06-07 17:34:41
 - **Status:** Correct
@@ -60,7 +83,7 @@ class Solution {
 };
 ```
 
-#### Solution 2 (Java)
+#### Solution 3 (Java)
 
 - **Submitted:** 2026-04-18 10:51:17
 - **Status:** Correct
@@ -80,4 +103,4 @@ class Solution:
         return Max
 ```
 
-*Generated on: 12/27/2026, 9:12:34 AM*
+*Generated on: 12/27/2026, 9:14:29 AM*
