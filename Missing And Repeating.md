@@ -21,9 +21,44 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2026-12-29 18:21:29
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+    ArrayList<Integer> findTwoElement(int nums[]) {
+        // code here
+        int n = nums.length;
+        for(int i = 0 ; i<n ; i++) {
+            nums[i]-=1;
+        }
+        for(int i = 0 ; i<n ; i++){
+            nums[nums[i]%n]+=n;
+        }
+        int missing = -1 , repeating = -1;
+        for(int i = 0 ; i<n; i++){
+            int occurence = nums[i]/n;
+            if(occurence==0){
+                missing = i+1;
+            }
+            if(occurence>1){
+                repeating = i+1;
+            }
+        }
+        ArrayList<Integer>ans = new ArrayList<>();
+        ans.add(repeating);
+        ans.add(missing);
+        return ans;
+    }
+}
+```
+
+#### Solution 2 (Java)
 
 - **Submitted:** 2026-12-29 17:39:20
 - **Status:** Correct
@@ -59,4 +94,4 @@ class Solution {
 }
 ```
 
-*Generated on: 12/29/2026, 5:35:00 PM*
+*Generated on: 12/29/2026, 6:17:09 PM*
