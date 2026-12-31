@@ -4,103 +4,48 @@ The problem can be found at the following link: [Question Link](https://www.geek
 
 ### Problem Description
 
-**Task:** Given three lines that print the values of a, b, and c. comment out the line that prints the value of b.Comments are useful in any programming language to describe the purpose of functions or operations. They are ignored by the compiler, so they do not affect the execution of the code.Examples: Input: a = 5, b = 6, c = 15
+**Task:** Given a program that prints some statements about GeeksforGeeks, modify the program to:Use a single-line comment to comment out the line that prints Statement 2.Use a multi-line comment to comment out the block of code that prints Statement 4.The program should print only the first and third statements. Note: Comments are useful in any programming language to describe the purpose of functions or operations. They are ignored by the compiler, so they do not affect the execution of the code.Examples: Input: None
 
 #### Examples
 
 ##### Example 1
 
-- **Explanation:** 5 15Input:a = 6, b = 8, c = 10 6 10
+- **Explanation:** GeeksforGeeks is a computer science portal.It helps to prepare for technical interviews.
 
 ### Time and Auxiliary Space Complexity
 
 - **Expected Time Complexity:** O(1)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (3)
+### Accepted Solutions (1)
 
 #### Solution 1 (Java)
 
-- **Submitted:** 2026-12-06 20:31:00
-- **Status:** Correct
-- **Marks:** 0
-
-```java
-import java.util.Scanner;
-
-class GFG {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
-        int b = sc.nextInt();
-        int c = sc.nextInt();
-
-        // Prints a
-        System.out.println(a);
-
-        // Prints b
-        // System.out.println(b);
-
-        // Prints c
-        System.out.println(c);
-    }
-}
-```
-
-#### Solution 2 (Java)
-
-- **Submitted:** 2026-12-06 20:28:55
-- **Status:** Correct
-- **Marks:** 0
-
-```java
-import java.util.Scanner;
-
-class GFG {
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
-        int b = sc.nextInt();
-        int c = sc.nextInt();
-
-        // Prints a
-        System.out.println(a);
-
-        // Prints b
-        // System.out.println(b);
-
-        // Prints c
-        System.out.println(c);
-    }
-}
-```
-
-#### Solution 3 (Java)
-
-- **Submitted:** 2026-12-06 20:28:46
+- **Submitted:** 2026-12-31 22:15:32
 - **Status:** Correct
 - **Marks:** 1
 
 ```java
-import java.util.Scanner;
-
 class GFG {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
-        int b = sc.nextInt();
-        int c = sc.nextInt();
 
-        // Prints a
-        System.out.println(a);
+        // Statement 1
+        System.out.println("GeeksforGeeks is a computer science portal.");
 
-        // Prints b
-        // System.out.println(b);
+        // Statement 2
+        //System.out.println("GeeksforGeeks provides coding practice problems.");
 
-        // Prints c
-        System.out.println(c);
+        // Statement 3
+        System.out.println("It helps to prepare for technical interviews.");
+
+         /*
+        // Statement 4
+        System.out.println(
+            "GeeksforGeeks offers learning resources in various domains.");
+        */
+        // System.out.println("It helps learners improve their problem-solving skills.");
     }
 }
 ```
 
-*Generated on: 12/6/2026, 8:45:33 PM*
+*Generated on: 12/31/2026, 10:11:08 PM*
